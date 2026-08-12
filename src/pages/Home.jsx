@@ -14,7 +14,7 @@ function Home() {
         <h1>Civic AI</h1>
 
         <h2>
-          Smart Civic Complaint Management Powered by AI
+          REPORT. TRACK. RESOLVE
         </h2>
 
         <p>
